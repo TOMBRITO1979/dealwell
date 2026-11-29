@@ -33,18 +33,20 @@ function renderGrid(){
   for(const p of items){
     const cover=coverOf(p);
     const card=document.createElement('article'); card.className='card';
+    const coverWrap=document.createElement('div'); coverWrap.className='cover-wrap';
     const img=document.createElement('img'); img.className='cover'; img.loading='lazy';
     img.src = cover ? cover.src : 'data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"/>';
     img.alt=p.name; img.onclick=()=>openLightbox(p);
+    const badge=document.createElement('span'); badge.className='badge'; badge.textContent=p.channel;
+    coverWrap.appendChild(img); coverWrap.appendChild(badge);
     const body=document.createElement('div'); body.className='body';
-    const meta=document.createElement('div'); meta.className='meta';
-    meta.textContent=`${p.category} · ${p.channel}`;
+    const meta=document.createElement('div'); meta.className='meta'; meta.textContent=p.category;
     const h3=document.createElement('h3'); h3.className='name'; h3.textContent=p.name;
     const desc=document.createElement('p'); desc.className='desc'; desc.textContent=p.description||'';
     body.appendChild(meta); body.appendChild(h3); body.appendChild(desc);
     const a=document.createElement('a'); a.className='btn'; a.href=safeUrl(p.link);
     a.target='_blank'; a.rel='nofollow sponsored noopener'; a.textContent=buttonLabel(p.channel);
-    body.appendChild(a); card.appendChild(img); card.appendChild(body); grid.appendChild(card);
+    body.appendChild(a); card.appendChild(coverWrap); card.appendChild(body); grid.appendChild(card);
   }
 }
 

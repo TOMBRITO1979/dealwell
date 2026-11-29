@@ -3,24 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>DealWell — Our Picks</title>
-  <meta name="description" content="DealWell — curated product picks.">
+  <title>DealWell — Shopping designed around you</title>
+  <meta name="description" content="DealWell — handpicked product deals from Amazon, TikTok and more.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
   <header class="site-header">
-    <div class="brand">DealWell<span class="dot">.</span></div>
-    <input id="search" class="search" type="search" placeholder="Search picks…" aria-label="Search products">
+    <div class="header-inner">
+      <a class="brand" href="/">DealWell</a>
+      <div class="searchwrap">
+        <svg class="search-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 21l-4.3-4.3M11 19a8 8 0 100-16 8 8 0 000 16z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search" class="search" type="search" placeholder="What are you shopping for today?" aria-label="Search products">
+      </div>
+    </div>
   </header>
 
-  <nav id="tabs" class="tabs" aria-label="Categories"></nav>
-
   <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1 class="hero-title">Our favorite finds.</h1>
+        <p class="hero-sub">Handpicked deals from Amazon, TikTok &amp; more — refreshed every day.</p>
+      </div>
+    </section>
+
+    <nav id="tabs" class="tabs" aria-label="Categories"></nav>
+
     <div id="grid" class="grid" aria-live="polite"></div>
     <p id="empty" class="empty" hidden>No picks found.</p>
   </main>
 
   <footer class="site-footer">
+    <div class="foot-brand">DealWell</div>
     <p>As an affiliate, DealWell earns from qualifying purchases.</p>
   </footer>
 
