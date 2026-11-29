@@ -29,6 +29,21 @@ main{max-width:1240px;margin:0 auto;padding:0 22px 56px}
 .hero-title{margin:0;font-size:clamp(30px,5vw,46px);font-weight:800;letter-spacing:-.03em;line-height:1.05}
 .hero-sub{margin:12px 0 0;font-size:clamp(15px,2.2vw,18px);font-weight:500;opacity:.92;max-width:40ch}
 
+/* Promotional "poster" deals hero */
+.hero-deals{
+  text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:66px 24px 60px;
+  background:radial-gradient(130% 150% at 50% 0%,#7c4dff 0%,#4a1fc0 44%,#160b36 100%);
+  overflow:hidden;position:relative;
+}
+.hero-deals::after{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 80% 110%,rgba(255,255,255,.14),transparent 60%);pointer-events:none}
+.poster{
+  position:relative;margin:0;white-space:pre-line;color:#fff;font-weight:800;
+  font-size:clamp(40px,8.5vw,86px);line-height:.95;letter-spacing:-.045em;
+  text-shadow:0 4px 40px rgba(0,0,0,.28);
+}
+.hero-deals .hero-sub{max-width:46ch;margin-top:18px;opacity:.9}
+
 /* Category pills */
 .tabs{display:flex;gap:10px;flex-wrap:wrap;padding:22px 0 6px;position:sticky;top:69px;background:var(--bg);z-index:10}
 .tab{font:inherit;font-size:14px;font-weight:600;cursor:pointer;border:1px solid var(--line);background:var(--chip);color:var(--chip-ink);padding:9px 18px;border-radius:999px;transition:all .15s}
