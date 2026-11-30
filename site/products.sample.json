@@ -1,42 +1,371 @@
 {
   "generated_at": "2026-11-29T00:00:00Z",
-  "categories": ["Beauty", "Tech", "Home", "Kitchen", "Outdoors"],
+  "categories": [
+    "Beauty",
+    "Tech",
+    "Home",
+    "Kitchen",
+    "Outdoors"
+  ],
   "products": [
-    { "id": 1, "name": "HydroJug Traveler 40oz Water Bottle", "category": "Outdoors", "description": "Ceramic-lined, triple-wall insulated with flip straw.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B0H4X1SBC7",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/51Sn-cOmIHL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 2, "name": "Stanley Quencher H2.0 Tumbler 40oz", "category": "Outdoors", "description": "Flow State, Ash — handle, straw, cup-holder friendly.", "channel": "TikTok", "link": "https://www.tiktok.com/search?q=Stanley%20Quencher%20Tumbler%2040oz",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/41fVlf8ZJyL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 3, "name": "Owala FreeSip Water Bottle 24oz", "category": "Outdoors", "description": "Stainless steel with a free-sip spout.", "channel": "TikTok", "link": "https://www.tiktok.com/search?q=Owala%20FreeSip%20water%20bottle",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/71mL0rwKWNL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 4, "name": "Queen 4-Piece Sheet Set", "category": "Home", "description": "Breathable, cooling hotel-luxury sheets in white.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B01M16WBW1",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/71zGC0oAIXL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 5, "name": "Bedsure GentleSoft Throw Blanket", "category": "Home", "description": "Cozy, lightweight throw for the couch.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B0BPLB81LX",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/71lQ6usyNEL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 6, "name": "Beckham Hotel Pillows (Set of 2)", "category": "Home", "description": "Queen down-alternative pillows, washable.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B01LYNW421",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/61XtBANZuJL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 7, "name": "Bella 2-Slice Slim Toaster", "category": "Kitchen", "description": "Fits-anywhere long-slot toaster, Oatmilk.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B0CYJBB2JQ",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/71zZ0tSkfHL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 8, "name": "Apple AirPods Pro 3", "category": "Tech", "description": "Active noise cancellation with live translation.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B0FQFB8FMG",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 9, "name": "Apple AirTag (2nd Gen)", "category": "Tech", "description": "Find keys, wallet and more with a tap.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B0GJTFXNRX",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/61Qd9Z9caRL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 10, "name": "Apple iPad 11-inch (A16)", "category": "Tech", "description": "Liquid Retina display, 128GB, Wi-Fi 6.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B0DZ77D5HL",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/61Q-vahOT9L._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 11, "name": "Amazon Echo Dot (5th Gen)", "category": "Tech", "description": "Vibrant-sounding smart speaker for any room.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B09B8V1LZ3",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/71hNp8d9WvL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 12, "name": "Beats Solo 4 Headphones", "category": "Tech", "description": "50-hour battery, spatial audio — Matte Black.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B0CZPLV566",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/515FE+S4yLL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 13, "name": "Amazon Echo Spot", "category": "Tech", "description": "Smart alarm clock designed for Alexa+.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B0BFC7WQ6R",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/61bA0fjrSXL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 14, "name": "Amazon Echo Show 8", "category": "Tech", "description": "Vibrant 8.7-inch HD display with spatial audio.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B0DC8ZMR1P",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/6103YGqRMjL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 15, "name": "Kitsch Satin Pillowcase", "category": "Beauty", "description": "Softer than silk — smooth, cooling satin.", "channel": "TikTok", "link": "https://www.tiktok.com/search?q=Kitsch%20satin%20pillowcase",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/71nDc1YtcVL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 16, "name": "Medicube Zero Pore Pads 2.0", "category": "Beauty", "description": "Dual-textured exfoliating pads with 4.5% AHA.", "channel": "TikTok", "link": "https://www.tiktok.com/search?q=medicube%20zero%20pore%20pads",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/71Mcspt-6AL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 17, "name": "BIODANCE Bio-Collagen Mask (4ct)", "category": "Beauty", "description": "Overnight hydrogel masks for glass skin.", "channel": "TikTok", "link": "https://www.tiktok.com/search?q=BIODANCE%20bio%20collagen%20mask",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/51ubxqzNGIL._AC_UL600_SR600,400_.jpg"} ] },
-    { "id": 18, "name": "LANEIGE Lip Sleeping Mask", "category": "Beauty", "description": "Overnight care for dry, flaky lips.", "channel": "Amazon", "link": "https://www.amazon.com/dp/B07XXPHQZK",
-      "media": [ {"type":"image","src":"https://images-na.ssl-images-amazon.com/images/I/61u6yajtlJL._AC_UL600_SR600,400_.jpg"} ] }
+    {
+      "id": 1,
+      "name": "HydroJug Traveler 40oz Water Bottle",
+      "category": "Outdoors",
+      "description": "Ceramic-lined, triple-wall insulated with flip straw.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B0H4X1SBC7",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/51Sn-cOmIHL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Designed for easy use with an ambidextrous lid, a circular flip straw and a comfortable grip handle — great for hiking, school, work, gym, the car cup holder, or your bag.",
+        "Sturdy and leak-proof, with a non-slip rubber base and top-quality materials for durability.",
+        "Stylish and functional in multiple colors, so every sip is both a delight and a statement.",
+        "Dishwasher safe with a detachable straw for thorough, easy cleaning."
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Stanley Quencher H2.0 Tumbler 40oz",
+      "category": "Outdoors",
+      "description": "Flow State, Ash — handle, straw, cup-holder friendly.",
+      "channel": "TikTok",
+      "link": "https://www.tiktok.com/search?q=Stanley%20Quencher%20Tumbler%2040oz",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/41fVlf8ZJyL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Double-wall vacuum insulation keeps drinks cold, iced, or hot for hours. The narrow base fits most car cup holders.",
+        "Advanced FlowState lid with a rotating cover and three positions: splash-resistant straw opening, drink opening, and full-cover top. Comfort-grip handle included.",
+        "Built from 90% recycled BPA-free stainless steel for durability and sustainable sipping.",
+        "Dishwasher safe — pop the tumbler and lid in and they come out pristine, with no retained stains or smells."
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Owala FreeSip Water Bottle 24oz",
+      "category": "Outdoors",
+      "description": "Stainless steel with a free-sip spout.",
+      "channel": "TikTok",
+      "link": "https://www.tiktok.com/search?q=Owala%20FreeSip%20water%20bottle",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/71mL0rwKWNL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Two ways to sip: drink upright through the built-in straw, or tilt to swig. A push-button lid opens easily and keeps the spout clean.",
+        "100% leakproof when locked — the carry loop doubles as a lock to help prevent accidental opening.",
+        "Triple-wall insulated stainless steel keeps drinks cold for up to 24 hours (not for hot liquids).",
+        "Slim, cup-holder-friendly design fits most cars, bikes, and backpacks."
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Queen 4-Piece Sheet Set",
+      "category": "Home",
+      "description": "Breathable, cooling hotel-luxury sheets in white.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B01M16WBW1",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/71zGC0oAIXL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "4-piece set: 1 flat sheet, 1 fitted sheet, and 2 pillowcases.",
+        "Deep pockets fit mattresses up to about 16 inches deep — a universal size that fits most beds.",
+        "Breathable, cool, and super silky soft — great for any bedroom, guest room, kids' room, or RV.",
+        "Made from high-quality double-brushed microfiber yarns for a soft, lightweight feel."
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Bedsure GentleSoft Throw Blanket",
+      "category": "Home",
+      "description": "Cozy, lightweight throw for the couch.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B0BPLB81LX",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/71lQ6usyNEL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Gift-ready for the holidays — a thoughtful, cozy present for Christmas, Thanksgiving, birthdays, and housewarmings.",
+        "Ultra-soft premium microfiber with a fluffy feel and lightweight comfort for bed or couch.",
+        "Classic striped texture in a neutral white tone that complements almost any room's decor.",
+        "Perfect for quiet evenings, movie nights, and relaxing through fall and winter."
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Beckham Hotel Pillows (Set of 2)",
+      "category": "Home",
+      "description": "Queen down-alternative pillows, washable.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B01LYNW421",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/61XtBANZuJL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Set of 2 Queen pillows, each 20 x 28 inches with a plush 8-inch loft and a 250-thread-count 100% cotton cover.",
+        "Medium-firm feel holds your head up all night — well suited to side and back sleepers.",
+        "Breathable cotton cover lets air move through, so the pillow feels cooler and fresher than microfiber.",
+        "Filled with down-alternative hollow fiber, spread evenly edge to edge — no empty corners or lumpy middle."
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Bella 2-Slice Slim Toaster",
+      "category": "Kitchen",
+      "description": "Fits-anywhere long-slot toaster, Oatmilk.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B0CYJBB2JQ",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/71zZ0tSkfHL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Slim 3.58-inch profile fits comfortably on any countertop without taking up much space.",
+        "One extra-wide, 10-inch long slot fits two slices side by side, or bagels, baguettes, and Texas toast.",
+        "Six shade settings plus a cancel function let you dial in anything from lightly golden to dark and crispy.",
+        "Removable crumb tray and a cord wrap keep cleanup easy and your countertop tidy."
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Apple AirPods Pro 3",
+      "category": "Tech",
+      "description": "Active noise cancellation with live translation.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B0FQFB8FMG",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "World's best in-ear Active Noise Cancellation — removes up to 2x more unwanted noise than AirPods Pro 2.",
+        "Breakthrough audio with a new acoustic architecture: transformed bass, detailed clarity, and vivid vocals.",
+        "Built-in heart rate sensing tracks heart rate and calories across up to 50 workout types.",
+        "Live Translation helps you communicate across language barriers, powered by Apple Intelligence."
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Apple AirTag (2nd Gen)",
+      "category": "Tech",
+      "description": "Find keys, wallet and more with a tap.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B0GJTFXNRX",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/61Qd9Z9caRL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Attach one to an item and keep track of it in the Find My app.",
+        "Expanded Precision Finding gives step-by-step directions to your lost item on iPhone and Apple Watch.",
+        "Enhanced speaker is 50% louder with a distinctive chime, so it's easier to hear and find.",
+        "Upgraded Ultra Wideband and Bluetooth let you locate items from farther away than before."
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Apple iPad 11-inch (A16)",
+      "category": "Tech",
+      "description": "Liquid Retina display, 128GB, Wi-Fi 6.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B0DZ77D5HL",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/61Q-vahOT9L._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Superfast A16 chip, a stunning 11-inch Liquid Retina display, advanced cameras, fast Wi-Fi, and USB-C.",
+        "All-day battery life and storage from 128GB up to 512GB for games, photos, and video editing.",
+        "Liquid Retina display with True Tone adjusts to the room's light for comfortable viewing.",
+        "iPadOS runs multiple apps at once, supports Apple Pencil with Scribble, and over a million iPad apps."
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Amazon Echo Dot (5th Gen)",
+      "category": "Tech",
+      "description": "Vibrant-sounding smart speaker for any room.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B09B8V1LZ3",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/71hNp8d9WvL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Play music, audiobooks, and podcasts from Amazon Music, Apple Music, Spotify, and more, or via Bluetooth.",
+        "Ask Alexa for weather, timers, answers, and jokes — or tap to snooze your morning alarm.",
+        "Control compatible smart home devices with your voice and motion- or temperature-triggered routines.",
+        "Pair with other Echo devices for multi-room audio or a Fire TV home-theater setup."
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Beats Solo 4 Headphones",
+      "category": "Tech",
+      "description": "50-hour battery, spatial audio — Matte Black.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B0CZPLV566",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/515FE+S4yLL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Custom acoustic architecture and updated drivers deliver powerful, balanced Beats sound.",
+        "Personalized Spatial Audio with dynamic head tracking puts you inside movies and music on Apple platforms.",
+        "Flex-grip headband and adjustable earcups give a secure fit that holds through workouts and all-day wear.",
+        "UltraPlush ear cushions stay soft and comfortable through long listening sessions."
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Amazon Echo Spot",
+      "category": "Tech",
+      "description": "Smart alarm clock designed for Alexa+.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B0BFC7WQ6R",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/61bA0fjrSXL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "A sleek smart alarm clock with Alexa and big, vibrant sound to help you wake up and wind down.",
+        "Customizable clock face shows time, weather, and song titles, and controls your smart home.",
+        "Rich sound with clear vocals and deep bass — just ask Alexa to play music, podcasts, and audiobooks.",
+        "Set a routine that gently wakes you with music and gradual light."
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Amazon Echo Show 8",
+      "category": "Tech",
+      "description": "Vibrant 8.7-inch HD display with spatial audio.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B0DC8ZMR1P",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/6103YGqRMjL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Vibrant 8.7-inch HD touchscreen with a built-in smart home hub and the AZ3 Pro chip for fast performance.",
+        "Stream Prime Video, Netflix, and music with room-filling spatial audio, crisp vocals, and a wide soundstage.",
+        "See recipes, your calendar, and shopping lists at a glance — your everyday kitchen assistant.",
+        "Pair and control thousands of Alexa smart home devices and view camera feeds without a separate hub."
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Kitsch Satin Pillowcase",
+      "category": "Beauty",
+      "description": "Softer than silk — smooth, cooling satin.",
+      "channel": "TikTok",
+      "link": "https://www.tiktok.com/search?q=Kitsch%20satin%20pillowcase",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/71nDc1YtcVL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "A luxurious, silk-like satin pillowcase that reduces friction to help minimize frizz, tangles, and sleep lines.",
+        "Zipper closure keeps the pillow securely in place all night — no slipping or bunching.",
+        "Cool, breathable, and ultra-soft for year-round comfort that's gentle on skin, hair, and lashes."
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Medicube Zero Pore Pads 2.0",
+      "category": "Beauty",
+      "description": "Dual-textured exfoliating pads with 4.5% AHA.",
+      "channel": "TikTok",
+      "link": "https://www.tiktok.com/search?q=medicube%20zero%20pore%20pads",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/71Mcspt-6AL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Dual-textured exfoliating pads that refine pores and smooth skin for those battling excess oil.",
+        "Powered by White Willow Bark (natural BHA), Citric Acid (AHA), and soothing botanical extracts.",
+        "Lavender adds a calming, therapeutic touch to the deep-cleansing routine.",
+        "Clinically shown to reduce sebum/oil by 47.1% and pore waste by 87.3%."
+      ]
+    },
+    {
+      "id": 17,
+      "name": "BIODANCE Bio-Collagen Mask (4ct)",
+      "category": "Beauty",
+      "description": "Overnight hydrogel masks for glass skin.",
+      "channel": "TikTok",
+      "link": "https://www.tiktok.com/search?q=BIODANCE%20bio%20collagen%20mask",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/51ubxqzNGIL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "Ultra-low-molecular collagen helps refine enlarged pores and smooth the look of fine lines and wrinkles.",
+        "Oligo-hyaluronic acid hydrates the surface and deeper layers for soft, smooth, well-moisturized skin.",
+        "Galactomyces Ferment Filtrate and Niacinamide help even skin tone for a healthier, radiant look.",
+        "Signature hydrogel mask turns transparent overnight as the essence melts in for a glass-skin glow."
+      ]
+    },
+    {
+      "id": 18,
+      "name": "LANEIGE Lip Sleeping Mask",
+      "category": "Beauty",
+      "description": "Overnight care for dry, flaky lips.",
+      "channel": "Amazon",
+      "link": "https://www.amazon.com/dp/B07XXPHQZK",
+      "media": [
+        {
+          "type": "image",
+          "src": "https://images-na.ssl-images-amazon.com/images/I/61u6yajtlJL._AC_UL600_SR600,400_.jpg"
+        }
+      ],
+      "details": [
+        "2026 Allure Readers' Choice Award winner — an overnight treatment that delivers 12-hour hydration for dry, flaky lips.",
+        "Berry Fruit Complex adds antioxidants while coconut oil, shea butter, and murumuru seed butter deliver moisture.",
+        "Make it a bedtime ritual: smooth on a generous layer, leave overnight, and wipe away any excess in the morning.",
+        "Apply a thin layer in the morning to smooth the look of lips before lipstick, liner, gloss, or tint."
+      ]
+    }
   ]
 }

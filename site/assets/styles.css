@@ -91,6 +91,11 @@ main{max-width:1240px;margin:0 auto;padding:0 22px 56px}
 .d-desc{font-size:16px;color:#374151;margin:0 0 26px;max-width:52ch}
 .d-cta{margin:0;font-size:16px;padding:15px;border-radius:14px;max-width:420px}
 .d-note{font-size:13px;color:var(--muted);margin:12px 0 0}
+.d-about{margin-top:44px;max-width:760px;border-top:1px solid var(--line);padding-top:28px}
+.d-section-title{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0 0 14px}
+.d-details{margin:0;padding-left:22px;display:flex;flex-direction:column;gap:10px}
+.d-details li{font-size:15px;line-height:1.55;color:#374151}
+.d-details li::marker{color:var(--purple)}
 .related{margin-top:56px}
 .related-title{font-size:20px;font-weight:800;letter-spacing:-.02em;margin:0 0 18px}
 .related-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:20px}

@@ -142,6 +142,15 @@ function renderDetail(p){
   dgrid.append(gallery,info);
   detailEl.appendChild(dgrid);
 
+  // About this item (full description)
+  if(p.details && p.details.length){
+    const about=document.createElement('section'); about.className='d-about';
+    const ah=document.createElement('h2'); ah.className='d-section-title'; ah.textContent='About this item';
+    const ul=document.createElement('ul'); ul.className='d-details';
+    for(const line of p.details){ const li=document.createElement('li'); li.textContent=line; ul.appendChild(li); }
+    about.append(ah,ul); detailEl.appendChild(about);
+  }
+
   // Related
   const rel=relatedProducts(p);
   if(rel.length){
